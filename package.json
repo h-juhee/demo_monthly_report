@@ -1,26 +1,15 @@
 {
-  "name": "clinic-portfolio",
+  "name": "monthly-report",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --port 4178",
+    "dev": "vite --port 4188",
     "build": "vite build",
-    "preview": "vite preview --port 4179",
-    "test": "tsc && vite build && node verify.mjs"
-  },
-  "dependencies": {
-    "pretendard": "^1.3.9",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "recharts": "^2.15.4"
+    "preview": "vite preview --port 4189",
+    "test": "npm run build && node verify.mjs"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.5",
-    "@types/react": "^19.3.3",
-    "@types/react-dom": "^19.3.0",
     "playwright": "^1.61.0",
-    "tailwindcss": "^4.3.5",
-    "typescript": "^5.9.3",
     "vite": "^8.4.2"
   }
 }

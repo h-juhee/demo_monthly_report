@@ -1,10 +1,5 @@
-﻿import { defineConfig } from "vite";
-import tailwind from "@tailwindcss/vite";
-import { fileURLToPath } from "node:url";
-export default defineConfig({
+export default {
   base: "./",
-  plugins: [tailwind()],
-  resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
-  server: { hmr: false },
-  build: { assetsInlineLimit: 5000000 },
-});
+  server: { hmr: false, strictPort: true },
+  preview: { strictPort: true },
+};
